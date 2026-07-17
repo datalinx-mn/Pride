@@ -4,6 +4,7 @@ import { createInvoice } from "~/lib/qpay";
 import { useState, useEffect } from "react";
 
 export const Route = createFileRoute("/checkout")({
+  head: () => ({ meta: [{ title: "Захиалга баталгаажуулах — Crocs Mongolia" }] }),
   component: Checkout,
 });
 

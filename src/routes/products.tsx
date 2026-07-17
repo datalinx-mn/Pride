@@ -4,6 +4,7 @@ import { ProductCard } from "~/components/ProductCard";
 import { useState } from "react";
 
 export const Route = createFileRoute("/products")({
+  head: () => ({ meta: [{ title: "Бүтээгдэхүүн — Crocs Mongolia" }] }),
   component: Products,
 });
 

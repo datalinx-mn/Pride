@@ -3,6 +3,7 @@ import { checkPayment } from "~/lib/qpay";
 import { useEffect, useState } from "react";
 
 export const Route = createFileRoute("/payment/callback")({
+  head: () => ({ meta: [{ title: "Төлбөрийн төлөв — Crocs Mongolia" }] }),
   component: PaymentCallback,
 });
 

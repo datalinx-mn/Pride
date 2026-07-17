@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/contact")({
+  head: () => ({ meta: [{ title: "Холбоо барих — Crocs Mongolia" }] }),
   component: Contact,
 });
 

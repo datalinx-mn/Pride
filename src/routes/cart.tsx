@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCart } from "~/context/CartContext";
 
 export const Route = createFileRoute("/cart")({
+  head: () => ({ meta: [{ title: "Сагс — Crocs Mongolia" }] }),
   component: Cart,
 });
 

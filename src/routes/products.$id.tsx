@@ -4,6 +4,7 @@ import { useCart } from "~/context/CartContext";
 import { useState } from "react";
 
 export const Route = createFileRoute("/products/$id")({
+  head: ({ params }) => { const product = getProductById(params.id); return { meta: [{ title: `${product?.nameMn ?? "Бүтээгдэхүүн"} — Crocs Mongolia` }] }; },
   component: ProductDetail,
 });
 

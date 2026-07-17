@@ -3,6 +3,7 @@ import { getFeaturedProducts } from "~/data/products";
 import { ProductCard } from "~/components/ProductCard";
 
 export const Route = createFileRoute("/")({
+  head: () => ({ meta: [{ title: "Crocs Mongolia — Жинхэнэ Crocs Монголд" }] }),
   component: Home,
 });
 
